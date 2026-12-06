@@ -1,0 +1,15 @@
+# Gradle / Android build output
+.gradle/
+build/
+*/build/
+local.properties
+*.iml
+.idea/
+.DS_Store
+
+# Local Firebase configuration (never commit credentials/config)
+app/google-services.json
+
+# Signing keys
+*.jks
+*.keystore
